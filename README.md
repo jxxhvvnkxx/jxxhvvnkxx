@@ -48,8 +48,6 @@
 <img src="https://img.shields.io/badge/SQLD-2E9EF7?style=for-the-badge" />
 <img src="https://img.shields.io/badge/ADsP-2E9EF7?style=for-the-badge" />
 <img src="https://img.shields.io/badge/네트워크관리사_2급-2E9EF7?style=for-the-badge" />
-<img src="https://img.shields.io/badge/정보처리기능사-2E9EF7?style=for-the-badge" />
-<img src="https://img.shields.io/badge/정보기기운용기능사-2E9EF7?style=for-the-badge" />
 
 **Contact**
 <br><br>
