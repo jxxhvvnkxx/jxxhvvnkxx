@@ -6,9 +6,9 @@
 
 <br><br>
 
-🎓 Myongji University — Applied Software, Department of Convergence Software · 3rd Year (Mar 2022 – Present)
+🎓 Myongji University — Applied Software, Department of Convergence Software · 3rd Year
 <br>
-🦁 Likelion 14th Cohort — Fullstack Track (Mar 2026 – Dec 2026)
+🦁 Likelion 14th Cohort — Fullstack Track
 
 <br>
 
