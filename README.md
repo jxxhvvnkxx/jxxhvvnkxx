@@ -31,6 +31,7 @@
 
 **Certifications**
 <br><br>
+<img src="https://img.shields.io/badge/PC정비사 1급-2E9EF7?style=for-the-badge" />
 <img src="https://img.shields.io/badge/정보처리산업기사-2E9EF7?style=for-the-badge" />
 <img src="https://img.shields.io/badge/SQLD-2E9EF7?style=for-the-badge" />
 <img src="https://img.shields.io/badge/ADsP-2E9EF7?style=for-the-badge" />
